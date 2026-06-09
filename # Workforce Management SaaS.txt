@@ -1,0 +1,291 @@
+# Workforce Management SaaS
+
+# MVP Product Backlog
+
+## Release Goal
+
+Enable a company to:
+
+* Register
+* Create employees
+* Track attendance
+* Manage leave
+* Record daily activities
+* Generate reports
+
+---
+
+# EPIC 1 - SaaS Foundation
+
+## User Story
+
+As a company owner,
+I want to create my company account,
+So that I can use the system.
+
+### Tasks
+
+* Create solution structure
+* Configure Azure App Service
+* Configure Azure SQL
+* Configure Application Insights
+* Create tenant model
+* Create company table
+* Create subscription table
+* Create company registration API
+* Create company onboarding UI
+* Create JWT authentication
+* Create login API
+* Create login page
+
+### Done Criteria
+
+* Company can register
+* Company can login
+* Company data isolated
+
+---
+
+# EPIC 2 - User & Role Management
+
+## User Story
+
+As a company admin,
+I want to manage users,
+So that employees can access the system.
+
+### Tasks
+
+* Create roles table
+* Create users table
+* Create user management API
+* Create role management API
+* Create user listing screen
+* Create user create screen
+* Create user edit screen
+* Password reset functionality
+
+### Done Criteria
+
+* Admin can manage users
+* Role-based access working
+
+---
+
+# EPIC 3 - Employee Management
+
+## User Story
+
+As a company admin,
+I want to manage employee information.
+
+### Tasks
+
+* Employee entity
+* Employee repository
+* Employee CRUD API
+* Employee list screen
+* Employee create screen
+* Employee edit screen
+* Employee profile screen
+* Department master
+* Designation master
+
+### Done Criteria
+
+* Employee records maintained
+
+---
+
+# EPIC 4 - Attendance Management
+
+## User Story
+
+As an employee,
+I want to check in and check out.
+
+### Tasks
+
+* Attendance entity
+* Check-in API
+* Check-out API
+* Attendance history API
+* Attendance list screen
+* Employee attendance page
+* GPS capture
+* Attendance validation
+
+### Done Criteria
+
+* Attendance captured successfully
+
+---
+
+# EPIC 5 - Leave Management
+
+## User Story
+
+As an employee,
+I want to apply for leave.
+
+### Tasks
+
+* Leave entity
+* Leave balance model
+* Leave request API
+* Leave approval API
+* Leave rejection API
+* Leave calendar screen
+* Leave history screen
+
+### Done Criteria
+
+* Leave workflow operational
+
+---
+
+# EPIC 6 - Daily Activity Management
+
+## User Story
+
+As an employee,
+I want to submit daily work activities.
+
+### Tasks
+
+* Activity entity
+* Activity create API
+* Activity list API
+* Activity update API
+* Activity history screen
+* Employee activity page
+
+### Done Criteria
+
+* Employee activities recorded
+
+---
+
+# EPIC 7 - Dashboard
+
+## User Story
+
+As a manager,
+I want workforce visibility.
+
+### Tasks
+
+* Dashboard API
+* Attendance summary widget
+* Leave summary widget
+* Activity summary widget
+* Company dashboard page
+
+### Done Criteria
+
+* Workforce metrics visible
+
+---
+
+# EPIC 8 - Reporting
+
+## User Story
+
+As a company admin,
+I want workforce reports.
+
+### Tasks
+
+* Attendance report API
+* Leave report API
+* Activity report API
+* Excel export
+* PDF export
+* Report filters
+
+### Done Criteria
+
+* Reports downloadable
+
+---
+
+# EPIC 9 - Mobile App
+
+## User Story
+
+As an employee,
+I want to access workforce functions from mobile.
+
+### Tasks
+
+* MAUI project setup
+* Login screen
+* Dashboard screen
+* Check-in screen
+* Check-out screen
+* Leave screen
+* Activity screen
+
+### Done Criteria
+
+* Mobile attendance operational
+
+---
+
+# EPIC 10 - SaaS Administration
+
+## User Story
+
+As a SaaS owner,
+I want to manage customers.
+
+### Tasks
+
+* Tenant listing
+* Subscription listing
+* Subscription expiry tracking
+* Tenant statistics
+* SaaS admin dashboard
+
+### Done Criteria
+
+* SaaS operational visibility available
+
+---
+
+# Release 1 Scope
+
+Included:
+
+* Company Registration
+* Authentication
+* User Management
+* Employee Management
+* Attendance
+* Leave
+* Daily Activities
+* Dashboard
+* Reports
+
+Excluded:
+
+* Payroll
+* Expense Claims
+* Biometric Integration
+* Shift Management
+* QR Attendance
+* AI Features
+* Notifications
+
+---
+
+# Definition Of Done
+
+* API completed
+* Unit tests completed
+* Integration tests completed
+* UI completed
+* Mobile completed (if applicable)
+* Code reviewed
+* Documentation updated
+* Deployed to Development Environment
